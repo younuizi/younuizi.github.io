@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>明星黑料大全_娱乐圈爆料盘点_明星八卦资讯平台</title>
+<meta name="description" content="明星黑料大全汇集娱乐圈最新爆料与明星八卦资讯，实时盘点热点事件、幕后解析与网友热议，提供可筛选的明星黑料专题与深度点评。">
+<meta name="keywords" content="明星黑料大全,娱乐圈爆料,明星八卦,娱乐资讯">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3fd6;
+  --brand-dark:#3b2a8f;
+  --accent:#e2457a;
+  --ink:#1c1830;
+  --ink-soft:#4a4463;
+  --line:#e3e0f0;
+  --bg:#f6f4fc;
+  --bg-alt:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,45,140,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;gap:5px;
+  padding:.5rem;border-radius:10px;border:1px solid var(--line);
+}
+.nav-toggle i{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.nav{width:100%;display:none;flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem;}
+.nav.open{display:flex;}
+.nav a{
+  padding:.6rem .8rem;border-radius:10px;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#efeafd;color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;padding:4.5rem 0 3.5rem;
+  background:linear-gradient(130deg,#3b2a8f 0%,#5b3fd6 45%,#b03a86 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.22),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:2rem;}
+.badge{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.35rem .8rem;border-radius:999px;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:.9rem 0;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);max-width:40em;color:rgba(255,255,255,.9);margin:0;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.2rem 2.5rem;margin-top:1.6rem;}
+.hero-stats div{min-width:110px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffe3ec;}
+.hero-stats span{font-size:.88rem;color:rgba(255,255,255,.8);}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,69,122,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(226,69,122,.45);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.28);}
+.btn-outline{border:1px solid var(--brand);color:var(--brand-dark);}
+.btn-outline:hover{background:#efeafd;}
+
+/* Section base */
+section{padding:3.4rem 0;}
+.section-head{margin-bottom:1.8rem;max-width:46em;}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.3;margin:.2rem 0 .6rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);}
+.alt-bg{background:var(--bg-alt);}
+
+/* Search + filters */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem;min-width:0;}
+.search-box input{
+  flex:1;min-width:0;padding:.65rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fbfaff;color:var(--ink);font-size:.95rem;
+}
+.search-box input::placeholder{color:#9a94b3;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  padding:.42rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  background:#efeafd;color:var(--brand-dark);border:1px solid transparent;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag:hover{background:#e2d9fb;}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand-dark);}
+.result-note{font-size:.88rem;color:var(--ink-soft);margin:0 0 1.1rem;}
+
+/* Bullet cards */
+.grid-news{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+.news-card{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc5f5;}
+.news-card img{aspect-ratio:16/9;object-fit:cover;}
+.news-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--ink-soft);}
+.pill{
+  background:#fdeaf1;color:#b03160;font-weight:700;padding:.15rem .6rem;border-radius:999px;
+}
+.news-body h3{font-size:1.08rem;margin:0;line-height:1.45;}
+.news-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.5rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.83rem;font-weight:600;
+  padding:.34rem .7rem;border-radius:999px;border:1px solid var(--line);
+  color:var(--ink-soft);background:#fbfaff;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:#f2edff;}
+.act.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Articles */
+.split{display:grid;gap:1.4rem;grid-template-columns:1fr;}
+.article-card{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.article-card h3{margin:.2rem 0 .6rem;font-size:1.14rem;}
+.article-card p{font-size:.93rem;color:var(--ink-soft);margin:0 0 .7rem;}
+.article-card ul{margin:.4rem 0 0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-soft);}
+.article-card li{margin-bottom:.35rem;}
+
+/* FAQ */
+.faq-item{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f5f2ff;}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.4rem;margin:0;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.timeline li{list-style:none;position:relative;padding:0 0 1.35rem 0;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.32rem;top:.42rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:700;color:var(--brand);}
+.timeline strong{font-size:.98rem;}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:.2rem 0 0;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#2f2266,#5b3fd6 60%,#a1367f);
+  color:#fff;border-radius:24px;padding:2.4rem 1.6rem;
+  display:grid;gap:1.2rem;align-items:center;
+}
+.cta h2{margin:0;font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.cta p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+
+/* Footer */
+.site-footer{
+  background:#1b1638;color:#cdc6e8;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.8;margin:0;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a:hover{color:#ffb8d0;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.8rem;color:#9c94bd;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#241d47;color:#fff;padding:.75rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 24px rgba(91,63,214,.4);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* Media queries */
+@media (min-width:768px){
+  .nav-toggle{display:none;}
+  .nav{display:flex;flex-direction:row;width:auto;margin-left:auto;padding:0;gap:.4rem;}
+  .hero{padding:5.5rem 0 4.5rem;}
+  .hero-inner{grid-template-columns:1.5fr 1fr;align-items:center;}
+  .grid-news{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr;}
+  .cta{grid-template-columns:1.4fr 1fr;padding:3rem 2.6rem;}
+}
+@media (min-width:1024px){
+  .grid-news{grid-template-columns:repeat(3,1fr);}
+  .split{grid-template-columns:repeat(3,1fr);}
+  section{padding:4.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">明星黑料<span>大全</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hot">热门爆料</a>
+      <a href="#analysis">深度解析</a>
+      <a href="#timeline">事件脉络</a>
+      <a href="#faq">常见问答</a>
+      <a href="#subscribe">爆料线索</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">娱乐资讯 · 实时盘点</span>
+        <h1>明星黑料大全：每天更新娱乐圈爆料与八卦脉络</h1>
+        <p class="lead">这里汇总娱乐圈热点事件、幕后沟通细节与网友讨论走向，把零散传闻整理成可查证的时间线。明星黑料大全只做信息梳理与观点呈现，帮助你在一屏之内理清事件的前因后果。</p>
+        <div class="hero-stats">
+          <div><strong>1,286</strong><span>累计爆料条目</span></div>
+          <div><strong>24h</strong><span>热点更新频率</span></div>
+          <div><strong>42</strong><span>分类标签体系</span></div>
+        </div>
+        <div class="hero-actions" style="margin-top:1.6rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="#hot">浏览今日爆料</a>
+          <a class="btn btn-ghost" href="#faq">了解内容规范</a>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1521931961826-fe48677230a5?auto=format&fit=crop&w=900&q=70" alt="明星黑料大全资讯编辑在整理娱乐圈爆料时间线" loading="lazy">
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Hotfeed</span>
+        <h2>今日热门爆料条目</h2>
+        <p>按热度整理的明星黑料大全条目，支持关键词搜索与标签筛选；每张卡片可点赞、收藏并复制分享链接。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索爆料关键词</label>
+          <input id="searchInput" type="search" placeholder="搜索明星姓名、事件类型或关键词…" autocomplete="off">
+          <button class="btn btn-outline" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="tags" id="tagBox" role="group" aria-label="按标签筛选">
+          <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="剧组" aria-pressed="false">剧组</button>
+          <button class="tag" data-tag="代言" aria-pressed="false">代言</button>
+          <button class="tag" data-tag="综艺" aria-pressed="false">综艺</button>
+          <button class="tag" data-tag="恋情" aria-pressed="false">恋情</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前展示全部 6 条精选爆料。</p>
+
+      <div class="grid-news" id="newsGrid">
+
+        <article class="news-card" data-tag="剧组" data-key="剧组 换角 片场 传闻">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="某剧组片场布景，对应明星黑料大全中的换角传闻条目" loading="lazy">
+          <div class="news-body">
+            <div class="card-meta"><span class="pill">剧组</span><span>12-24</span><span>热度 9.6</span></div>
+            <h3>新剧开机三天传出换角，片场排期表成关键线索</h3>
+            <p>多个信源指向同一件事：原定主演的档期与通告单出现明显冲突，剧组连夜调整拍摄顺序。明星黑料大全整理了三条互相印证的时间点，供读者自行判断。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="238">♡ <b>238</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="代言" data-key="代言 品牌 解约 商务">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="品牌门店橱窗与明星代言海报，对应代言解约爆料条目" loading="lazy">
+          <div class="news-body">
+            <div class="card-meta"><span class="pill">代言</span><span>12-23</span><span>热度 9.2</span></div>
+            <h3>商务代言集中调整，三家品牌先后撤下物料</h3>
+            <p>年末商务盘点窗口期，品牌方对签约艺人的舆情敏感度明显提升。本次调整集中在美妆与饮品两类，相关物料撤换节奏被网友逐帧比对。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="176">♡ <b>176</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="综艺" data-key="综艺 剪辑 镜头 争议">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="综艺录制现场灯光与镜头，对应综艺剪辑争议爆料" loading="lazy">
+          <div class="news-body">
+            <div class="card-meta"><span class="pill">综艺</span><span>12-22</span><span>热度 8.9</span></div>
+            <h3>综艺正片镜头分配引热议，未播片段流出后风向反转</h3>
+            <p>围绕某期节目的镜头时长分配，粉丝与路人各执一词。流出片段显示现场互动被大幅删减，节目组暂未回应，相关讨论已延伸至剪辑伦理层面。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="311">♡ <b>311</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="恋情" data-key="恋情 同框 行程 偶遇">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=800&q=70" alt="夜间城市街景，对应明星恋情同框行程爆料条目" loading="lazy">
+          <div class="news-body">
+            <div class="card-meta"><span class="pill">恋情</span><span>12-21</span><span>热度 8.4</span></div>
+            <h3>行程重叠时间线被整理，双方团队保持沉默</h3>
+            <p>两位艺人近两个月多次出现航班与酒店信息重叠，网友据此拼出完整行程图。明星黑料大全仅呈现公开行程信息，不对私人关系下结论。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="429">♡ <b>429</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="剧组" data-key="剧组 番位 通稿 物料">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="电影场记板与剧本，对应剧组番位争议爆料条目" loading="lazy">
+          <div class="news-body">
+            <div class="card-meta"><span class="pill">剧组</span><span>12-20</span><span>热度 8.1</span></div>
+            <h3>番位海报三易其稿，宣传方与艺方各有说法</h3>
+            <p>海报顺序反复修改在业内并不少见，但本次改动次数与间隔时间都被公开记录。通稿称谓、物料署名与官宣节奏构成了一份完整的对照表。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="154">♡ <b>154</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="代言" data-key="代言 直播 坑位费 带货">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="直播间设备与补光灯，对应明星带货坑位费爆料" loading="lazy">
+          <div class="news-body">
+            <div class="card-meta"><span class="pill">代言</span><span>12-19</span><span>热度 7.8</span></div>
+            <h3>直播带货数据口径不一，坑位费与返点被摆上台面</h3>
+            <p>同场直播的观看数与成交额出现多个版本，商家与经纪方对结算方式各持不同依据。这个话题也牵扯出明星商务合作的报价体系问题。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="203">♡ <b>203</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2>爆料从哪里来，又该如何读</h2>
+        <p>明星黑料大全的编辑部把每条爆料拆成「信源、证据、时间点、利益相关方」四要素，再决定是否收录与如何标注可信度等级。</p>
+      </div>
+      <div class="split">
+        <article class="article-card">
+          <span class="eyebrow">信源</span>
+          <h3>三类常见信源的可信度差异</h3>
+          <p>剧组工作人员、品牌商务对接人、行程代理这三类信源，掌握的信息颗粒度完全不同。前者看得到现场，后者看得到合同，代理方则熟悉行程与档期。</p>
+          <ul>
+            <li>现场信源：细节丰富，但情绪化描述较多</li>
+            <li>商务信源：节点准确，通常滞后于舆论发酵</li>
+            <li>行程信源：时间精确，容易与正常商务行程混淆</li>
+          </ul>
+        </article>
+        <article class="article-card">
+          <span class="eyebrow">证据</span>
+          <h3>物料、通告单与公开行程的价值</h3>
+          <p>一张海报的署名顺序、一份通告单的拍摄时段、一条航班信息的公开可见度，都能成为独立证据。把三类证据交叉比对，比单看截图可靠得多。</p>
+          <ul>
+            <li>物料证据：修改痕迹最常用于判断时间先后</li>
+            <li>文字证据：称谓变化往往早于舆论爆发</li>
+            <li>时间证据：重叠区间需排除公开工作行程</li>
+          </ul>
+        </article>
+        <article class="article-card">
+          <span class="eyebrow">立场</span>
+          <h3>热度不等于真相，这是收录原则</h3>
+          <p>明星黑料大全在收录时会标注「已回应」「未回应」「多方矛盾」三种状态。热度高的条目不一定证据充分，冷门的条目反而可能信息完整。</p>
+          <ul>
+            <li>未获回应的条目会保留争议空间</li>
+            <li>涉及私人生活的信息原则上淡化处理</li>
+            <li>爆料条目可随时根据新证据更新状态</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>本周娱乐圈爆料脉络</h2>
+        <p>把零散的热搜节点串成一条线，可以看到一波舆情从起势到回落通常需要四到六天，具体节奏取决于回应速度与品牌方是否表态。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time>12月24日 · 上午</time>
+          <strong>剧组换角传闻率先在小范围流传</strong>
+          <p>通告单调整信息最早出现在拍摄工作组内部，两小时内登上娱乐话题榜前列。</p>
+        </li>
+        <li>
+          <time>12月23日 · 晚间</time>
+          <strong>品牌方集中撤下代言物料</strong>
+          <p>三家品牌在两小时内完成官网与门店物料替换，动作节奏一致，被解读为商务层面的联动反应。</p>
+        </li>
+        <li>
+          <time>12月22日 · 下午</time>
+          <strong>综艺未播片段流出，讨论方向逆转</strong>
+          <p>原片段显示现场互动被大幅删减，舆论从指责艺人转向讨论剪辑呈现方式。</p>
+        </li>
+        <li>
+          <time>12月21日 · 深夜</time>
+          <strong>行程时间线整理帖引发二次传播</strong>
+          <p>网友自发整理航班与酒店公开信息，随后出现大量二次剪辑与节奏化传播内容。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于明星黑料大全的收录标准、信息更新与使用方式，这里集中回答读者最常提出的问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">明星黑料大全收录的内容如何判断可信度？</button>
+        <div class="faq-a"><p>每条条目都会标注信源类型与证据状态。信源分为现场、商务、行程三类，证据则包含物料、通告、公开行程等可核查材料。三类证据交叉印证后，条目才会进入推荐位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">条目更新后，旧说法还会保留吗？</button>
+        <div class="faq-a"><p>会保留，但会同步更新状态标签。被新证据推翻的判断会被标注为「已修正」，避免读者只看到阶段性结论而产生误解。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么有些爆料只有时间线没有结论？</button>
+        <div class="faq-a"><p>在多方信息互相矛盾、当事方尚未回应的情况下，我们倾向于只呈现可核查的时间线与公开材料，把判断权交给读者，而不是替读者下结论。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何向明星黑料大全提交爆料线索？</button>
+        <div class="faq-a"><p>可以通过页面底部的线索入口提交，建议附上可核查的时间、地点与材料来源。编辑部会先做信源核对，确认具备交叉证据后再决定是否收录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">涉及个人隐私的内容会怎么处理？</button>
+        <div class="faq-a"><p>涉及住址、家属、未成年人以及非公开医疗信息的内容一律不收录。即便已有传播，编辑部也会在整理时做淡化或移除处理。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>有线索？欢迎提交给明星黑料大全</h2>
+          <p>我们更看重可核查的材料，而非情绪化的转述。请尽量提供时间、地点与来源，编辑部会在核对后决定收录与标注方式。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="submitBtn" type="button">提交爆料线索</button>
+          <button class="btn btn-ghost" type="button" id="subscribeBtn">订阅每日盘点</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>明星黑料大全</h4>
+        <p>定位为娱乐圈爆料脉络与资讯整理平台，关注剧组、代言、综艺与行程相关的公开信息，呈现可核查的时间线与多方言说法。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热门爆料</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#timeline">事件脉络</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容原则</h4>
+        <ul>
+          <li>标注信源类型与证据状态</li>
+          <li>多方矛盾时保留争议空间</li>
+          <li>不收录涉及隐私的信息</li>
+          <li>条目随新证据持续更新</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 明星黑料大全 · 本页内容为信息整理与观点呈现，条目可依据新证据更新。</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"明星黑料大全",
+  "url":"https://example.com/",
+  "description":"明星黑料大全汇集娱乐圈最新爆料与明星八卦资讯，提供可筛选的爆料专题、时间线与深度解析。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid=document.getElementById('newsGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.news-card'));
+  var note=document.getElementById('resultNote');
+  var input=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('#tagBox .tag'));
+  var activeTag='all';
+  var keyword='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var tagOk=(activeTag==='all')||(card.dataset.tag===activeTag);
+      var text=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var keyOk=!keyword||text.indexOf(keyword)>-1;
+      var visible=tagOk&&keyOk;
+      card.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    if(shown===0){
+      note.textContent='没有找到匹配的爆料条目，试试更换关键词或标签。';
+    }else{
+      note.textContent='当前展示 '+shown+' 条爆料'+(keyword?'（关键词：'+keyword+'）':'')+(activeTag!=='all'?'（标签：'+activeTag+'）':'')+'。';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword=input.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword&&note.textContent.indexOf('没有找到')>-1){
+      showToast('未匹配到相关爆料，请调整关键词');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  input.addEventListener('input',function(){
+    if(input.value.trim()===''){keyword='';applyFilter();}
+  });
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    var saveBtn=e.target.closest('.save');
+    var shareBtn=e.target.closest('.share');
+
+    if(likeBtn){
+      var numEl=likeBtn.querySelector('b');
+      var n=parseInt(numEl.textContent,10);
+      if(likeBtn.classList.contains('on')){
+        likeBtn.classList.remove('on');
+        numEl.textContent=n-1;
+        likeBtn.firstChild.textContent='♡ ';
+      }else{
+        likeBtn.classList.add('on');
+        numEl.textContent=n+1;
+        likeBtn.firstChild.textContent='♥ ';
+        showToast('已点赞，热度 +1');
+      }
+      return;
+    }
+
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+      return;
+    }
+
+    if(shareBtn){
+      var card=shareBtn.closest('.news-card');
+      var title=card.querySelector('h3').textContent;
+      var url=location.href.split('#')[0]+'#hot';
+      var text=title+' - 明星黑料大全 '+url;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制，快去分享吧');
+        },function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems=Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  /* CTA 交互 */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    showToast('线索入口已打开，请附上时间与来源材料');
+  });
+  document.getElementById('subscribeBtn').addEventListener('click',function(){
+    showToast('已订阅每日盘点，热点更新将第一时间推送');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
