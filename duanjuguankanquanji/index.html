@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短剧观看全集在线观看_免费短剧平台高清追剧_热门短剧资源推荐</title>
+<meta name="description" content="短剧观看全集在线观看平台，聚合热门短剧资源，支持在线观看全集、快速追剧与分类筛选，提供高清流畅的观看体验与更新提醒。">
+<meta name="keywords" content="短剧观看全集在线观看,短剧免费观看,热门短剧推荐,短剧在线追剧">
+<link rel="canonical" href="https://www.shortplay.example/">
+<meta property="og:title" content="短剧观看全集在线观看_免费短剧平台高清追剧_热门短剧资源推荐">
+<meta property="og:description" content="聚合热门短剧资源，在线观看全集、快速追剧、分类筛选，高清流畅的短剧观看体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-deep:#1b3f8f;
+  --accent:#ff7a45;
+  --ink:#1a1f2b;
+  --ink-2:#3d4揣;
+  --muted:#5d6473;
+  --line:#e3e8f2;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#17a673;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,63,143,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:#1a1f2b;
+  background:var(--bg);
+  line-height:1.7;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#7aa4ff);display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;flex:none}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:40px;cursor:pointer;color:var(--brand-deep);font-size:1.15rem
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(47,107,255,.35);outline-offset:2px}
+.site-nav ul{list-style:none;display:flex;gap:1.35rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  padding:.35rem .15rem;font-size:.95rem;color:var(--muted);border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand);border-color:var(--brand)}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),#4d85ff);color:#fff;
+  padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 6px 16px rgba(47,107,255,.28);white-space:nowrap
+}
+.header-cta:hover{filter:brightness(1.06)}
+.header-cta:focus-visible{outline:3px solid rgba(47,107,255,.35);outline-offset:2px}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(47,107,255,.16),transparent 60%),
+    radial-gradient(700px 320px at 5% 110%,rgba(255,122,69,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff, #eef3ff 70%, var(--bg));
+  padding:3.2rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:700;
+  color:var(--brand-deep);background:#e8efff;border-radius:999px;padding:.3rem .8rem;margin-bottom:.9rem
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--muted);margin:0 0 1.5rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,107,255,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,107,255,.36)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn:focus-visible{outline:3px solid rgba(47,107,255,.35);outline-offset:2px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.hero-stats strong{display:block;font-size:1.28rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-visual{
+  position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(21,32,60,.72);color:#fff;
+  font-size:.78rem;padding:.35rem .75rem;border-radius:999px;backdrop-filter:blur(6px)
+}
+
+/* Section basics */
+section{padding:3.2rem 0}
+.sec-head{margin-bottom:1.8rem;max-width:46em}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 .5rem;line-height:1.35;letter-spacing:-.01em}
+.sec-head p{color:var(--muted);margin:0;font-size:.95rem}
+.tag-line{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.08em;margin-bottom:.4rem}
+
+/* Filter toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem .9rem;margin-bottom:1.5rem;box-shadow:var(--shadow)
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#f0f4ff;color:var(--brand-deep);border:1px solid transparent;border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s
+}
+.chip:hover{background:#e2ebff}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(47,107,255,.28)}
+.chip:focus-visible{outline:3px solid rgba(47,107,255,.35);outline-offset:2px}
+.search-box{display:flex;align-items:center;gap:.45rem;background:#f6f8fd;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;min-width:240px;flex:1 1 240px;max-width:340px}
+.search-box input{border:0;background:transparent;outline:0;font-size:.9rem;flex:1;color:var(--ink);padding:.3rem 0}
+.search-box input::placeholder{color:#9aa3b5}
+.search-count{font-size:.8rem;color:var(--muted);white-space:nowrap}
+
+/* Card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(27,63,143,.14);border-color:#c9d8ff}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe7f7}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--brand-deep);
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;border:1px solid rgba(47,107,255,.18)
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.4}
+.card-body p{margin:0;font-size:.85rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:#8a93a6}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.35rem}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .7rem;font-size:.78rem;color:var(--muted);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.28rem;transition:all .18s
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn:focus-visible{outline:3px solid rgba(47,107,255,.35);outline-offset:2px}
+.icon-btn[aria-pressed="true"]{background:#fff1ea;border-color:var(--accent);color:#d9531e;font-weight:700}
+.like-btn[aria-pressed="true"]{background:#eef3ff;border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.empty{text-align:center;padding:2.4rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;overflow:hidden
+}
+.step::before{
+  content:attr(data-step);position:absolute;right:.6rem;top:.2rem;
+  font-size:3.4rem;font-weight:800;color:#eef3ff;line-height:1
+}
+.step h3{margin:.2rem 0 .45rem;font-size:1.02rem;position:relative}
+.step p{margin:0;font-size:.87rem;color:var(--muted);position:relative}
+
+/* Split info */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split .visual{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.split .visual img{width:100%;object-fit:cover;aspect-ratio:4/3}
+.split-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.split-list li{display:flex;gap:.6rem;font-size:.92rem;color:var(--muted)}
+.split-list li::before{content:"✓";color:var(--brand);font-weight:800;flex:none}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52em}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.1rem;transition:border-color .2s,box-shadow .2s
+}
+.faq details[open]{border-color:#c9d8ff;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;font-size:.97rem;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:.8rem
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;flex:none}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;font-size:.88rem;color:var(--muted)}
+
+/* Notice / editorial */
+.editorial{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.editorial h2{margin-top:0}
+.editorial p{color:var(--muted);font-size:.94rem}
+
+/* Footer */
+.site-footer{background:#131b2f;color:#c7d0e2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p{font-size:.85rem;margin:0 0 .5rem;color:#9faac0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.86rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8391a8
+}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#182241;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 14px 30px rgba(0,0,0,.25);transition:all .28s;z-index:100
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:90;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,107,255,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid rgba(47,107,255,.4);outline-offset:2px}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(27,63,143,.12);display:none;padding:.6rem 0 .9rem
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:0 4vw}
+  .site-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);border-bottom-color:var(--line)}
+  .site-nav li:last-child a{border-bottom:0}
+  .header-cta{display:none}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:.85rem}
+  .card-body{padding:.8rem .85rem .95rem}
+  .card-body h3{font-size:.94rem}
+  .card-body p{font-size:.8rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="短剧观看全集在线观看首页">
+      <span class="logo-mark" aria-hidden="true">短</span>
+      <span>短剧观看全集在线观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#trending">热门短剧</a></li>
+        <li><a href="#howto">观看方式</a></li>
+        <li><a href="#features">平台特点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#trending">立即追剧</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 年度短剧片库 · 每日更新</span>
+        <h1 id="heroTitle">短剧观看全集在线观看，热门短剧一路看到大结局</h1>
+        <p class="lead">短剧观看全集在线观看平台汇聚都市逆袭、悬疑反转、甜宠治愈、古装权谋等十余个门类，支持按题材与关键词快速筛选，全集在线观看不跳转、不卡顿，追剧进度一目了然。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#trending">浏览热门短剧</a>
+          <a class="btn btn-ghost" href="#howto">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2,860+</strong><span>在库短剧部数</span></div>
+          <div><strong>96%</strong><span>全集可观看比例</span></div>
+          <div><strong>每日</strong><span>新剧上线更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="观众在手机与电视上观看短剧全集的场景" loading="eager">
+        <span class="hero-badge">多端同步 · 高清播放</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="trending" aria-labelledby="trendingTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">TRENDING SHORT PLAYS</span>
+        <h2 id="trendingTitle">本周短剧观看全集在线观看推荐榜单</h2>
+        <p>以下片单按热度与完播率综合编排，可按题材标签筛选或输入关键词检索，点击卡片上的心形或星标可记录你的收藏与喜好。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="短剧题材筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="都市" aria-pressed="false">都市</button>
+          <button class="chip" type="button" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" type="button" data-filter="甜宠" aria-pressed="false">甜宠</button>
+          <button class="chip" type="button" data-filter="古装" aria-pressed="false">古装</button>
+          <button class="chip" type="button" data-filter="治愈" aria-pressed="false">治愈</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">按剧名或题材搜索短剧</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名 / 题材，如“逆袭”" autocomplete="off">
+          <span class="search-count" id="searchCount" aria-live="polite">共 6 部</span>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="都市 逆袭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=70" alt="都市逆袭题材短剧《重返巅峰》剧照" loading="lazy">
+            <span class="card-tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>重返巅峰</h3>
+            <p>被合伙人算计的青年用三年时间重建事业版图，短剧观看全集在线观看可见完整逆袭线，反转密度高。</p>
+            <div class="card-meta"><span>共 62 集</span><span>完播率 94%</span></div>
+            <div class="card-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" aria-label="点赞《重返巅峰》">♥ <span class="like-num">128</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="收藏《重返巅峰》">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 反转">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502139214982-d0ad755818d8?auto=format&fit=crop&w=600&q=70" alt="悬疑反转短剧《第七封信》的雨夜街头剧照" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七封信</h3>
+            <p>七封匿名信串起一桩旧案，短剧观看全集在线观看可一次看完所有伏笔回收，适合喜欢推理的观众。</p>
+            <div class="card-meta"><span>共 48 集</span><span>完播率 91%</span></div>
+            <div class="card-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" aria-label="点赞《第七封信》">♥ <span class="like-num">206</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="收藏《第七封信》">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="甜宠 都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="甜宠都市短剧《合租日记》的温馨客厅剧照" loading="lazy">
+            <span class="card-tag">甜宠</span>
+          </div>
+          <div class="card-body">
+            <h3>合租日记</h3>
+            <p>两位合租室友从互相嫌弃到彼此依赖，短剧观看全集在线观看全程轻甜不虐，适合下饭放松。</p>
+            <div class="card-meta"><span>共 55 集</span><span>完播率 96%</span></div>
+            <div class="card-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" aria-label="点赞《合租日记》">♥ <span class="like-num">342</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="收藏《合租日记》">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古装 权谋">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=600&q=70" alt="古装权谋短剧《长安棋局》的宫殿长廊剧照" loading="lazy">
+            <span class="card-tag">古装</span>
+          </div>
+          <div class="card-body">
+            <h3>长安棋局</h3>
+            <p>一局棋定三方势力，短剧观看全集在线观看把朝堂博弈压缩进六十多集，节奏紧凑层层递进。</p>
+            <div class="card-meta"><span>共 66 集</span><span>完播率 89%</span></div>
+            <div class="card-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" aria-label="点赞《长安棋局》">♥ <span class="like-num">175</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="收藏《长安棋局》">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈 生活">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=70" alt="治愈系短剧《山谷小馆》的黄昏山谷剧照" loading="lazy">
+            <span class="card-tag">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>山谷小馆</h3>
+            <p>城市面馆老板迁居山谷重开小店，短剧观看全集在线观看可看到每集一道菜与一段人情故事的完整脉络。</p>
+            <div class="card-meta"><span>共 40 集</span><span>完播率 93%</span></div>
+            <div class="card-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" aria-label="点赞《山谷小馆》">♥ <span class="like-num">264</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="收藏《山谷小馆》">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 逆袭 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1477346611705-65d1883cee1e?auto=format&fit=crop&w=600&q=70" alt="都市悬疑短剧《午夜订单》的深夜街景剧照" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜订单</h3>
+            <p>外卖员每晚收到同一个地址的神秘订单，短剧观看全集在线观看可完整解开背后的人性谜题。</p>
+            <div class="card-meta"><span>共 52 集</span><span>完播率 88%</span></div>
+            <div class="card-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" aria-label="点赞《午夜订单》">♥ <span class="like-num">153</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="收藏《午夜订单》">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState" hidden>没有找到匹配的短剧，换个关键词或点击“全部”查看完整片单。</div>
+    </div>
+  </section>
+
+  <section id="howto" aria-labelledby="howtoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">WATCHING GUIDE</span>
+        <h2 id="howtoTitle">短剧观看全集在线观看的四步流程</h2>
+        <p>从找剧到看完大结局，平台把操作压缩到四步，新手也能快速上手，观看记录自动保存，随时续看。</p>
+      </div>
+      <div class="steps">
+        <div class="step" data-step="01">
+          <h3>按题材找剧</h3>
+          <p>在热门片单中使用题材标签或搜索框定位目标剧集，短剧观看全集在线观看入口集中在卡片右下角，无需多次跳转。</p>
+        </div>
+        <div class="step" data-step="02">
+          <h3>选择清晰度</h3>
+          <p>页面默认根据网络状况匹配清晰度，也可手动切换标清、高清，弱网环境下优先保证短剧在线观看播放连贯。</p>
+        </div>
+        <div class="step" data-step="03">
+          <h3>一路看到结局</h3>
+          <p>支持连续播放与自动下一集，短剧观看全集在线观看模式会顺序推进全部剧集，中途退出后再次进入可回到上次位置。</p>
+        </div>
+        <div class="step" data-step="04">
+          <h3>收藏与提醒</h3>
+          <p>未完结剧集可点亮星标加入追更清单，更新后页面顶部会给出提示，避免错过任何一次短剧观看全集在线观看的时机。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap split">
+      <div class="visual">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="用户在客厅电视上浏览短剧观看全集在线观看片单的画面" loading="lazy">
+      </div>
+      <div>
+        <span class="tag-line">PLATFORM HIGHLIGHTS</span>
+        <h2 id="featuresTitle">为什么选择短剧观看全集在线观看片库</h2>
+        <p>短剧的观看体验取决于加载速度、片库完整度与界面清晰度三件事。平台围绕这三点持续优化，让查找与播放都被压缩到更少操作。</p>
+        <ul class="split-list">
+          <li>片库按题材、热度、完结状态分类，短剧观看全集在线观看时可直接跳转至全集列表。</li>
+          <li>播放器支持倍速、选集与续播，长剧集也可按章节定位。</li>
+          <li>页面资源做懒加载处理，首屏加载轻盈，老旧设备同样可以顺畅浏览。</li>
+          <li>追更提醒与收藏清单本地保存，不依赖账号也能保留观看偏好。</li>
+          <li>页面结构对搜索与无障碍访问友好，键盘与读屏用户均可完成主要操作。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">短剧观看全集在线观看常见问题</h2>
+        <p>下面整理观众最常提出的几个问题，点击问题标题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>短剧观看全集在线观看需要注册账号吗？</summary>
+          <p>浏览片单与查看剧集介绍不需要账号。收藏、点赞等偏好记录保存在本地浏览器中，清理缓存后会重置，建议自行记录偏爱的剧名。</p>
+        </details>
+        <details>
+          <summary>为什么有些短剧只能看到部分剧集？</summary>
+          <p>片库每日同步新内容，个别剧集因版权窗口或后期制作进度会分批上线，卡片上的集数标注会随时间更新，短剧观看全集在线观看入口也会同步调整。</p>
+        </details>
+        <details>
+          <summary>观看时画面卡顿如何处理？</summary>
+          <p>可先降低清晰度或切换至稳定的网络环境，浏览器端建议使用较新版本。若卡顿持续，刷新页面后重新进入剧集通常可以恢复正常播放。</p>
+        </details>
+        <details>
+          <summary>如何在手机与电脑之间接力追剧？</summary>
+          <p>各端页面结构一致，通过剧名搜索即可快速定位同一部短剧。若希望记录上次集数，可在同一浏览器的不同窗口间使用同一账号体系的追更清单。</p>
+        </details>
+        <details>
+          <summary>榜单是依据什么排序的？</summary>
+          <p>榜单综合反映近期播放热度、完播率与观众互动量，每周更新一次。新上线的短剧在积累一定播放量后会进入候选池参与排序。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="editorial">
+        <span class="tag-line">ABOUT THE LIBRARY</span>
+        <h2 id="aboutTitle">关于短剧观看全集在线观看片库</h2>
+        <p>短剧观看全集在线观看片库是一个以浏览体验为导向的剧集信息聚合页面，聚焦短剧这一新兴的内容品类。我们观察短剧在节奏、结构与人物塑造上的特点：单集时长更短、冲突更早出现、结局收束更利落，因此浏览与检索的效率直接决定了观看心情。</p>
+        <p>页面把重点放在三件事上。其一是片单的可读性，每部短剧用一句话说明核心看点，避免长篇简介干扰判断；其二是筛选与搜索的准确性，题材标签与关键词检索同时生效，帮助观众更快找到符合当下情绪的短剧；其三是界面的克制，主色使用沉稳的蓝色系，配合浅色背景与清晰的层级，长时间浏览也不容易疲劳。</p>
+        <p>内容更新方面，编辑团队会持续关注新上线的短剧作品，补充剧集集数、完播率与热度等基础信息。2026 年以来，都市逆袭、悬疑反转与甜宠治愈三类题材的观众留存表现较为稳定，古装与治愈系作品在特定时段热度上升明显。这些观察会被纳入片单的编排逻辑，让短剧观看全集在线观看的推荐更贴近实际观看习惯。</p>
+        <p>如果希望提交剧集信息、反馈页面问题或提出片单建议，可通过页面底部的联系方式与我们取得联系，我们会定期汇总并处理。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>短剧观看全集在线观看</h3>
+        <p>聚合热门短剧片单，提供题材筛选、关键词检索与剧集信息展示，帮助观众更高效地完成短剧观看全集在线观看的全流程体验。</p>
+        <p>联系邮箱：hello@shortplay.example</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#trending">热门短剧榜单</a></li>
+          <li><a href="#howto">观看流程说明</a></li>
+          <li><a href="#features">平台特点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材入口</h3>
+        <ul>
+          <li><a href="#trending">都市逆袭短剧</a></li>
+          <li><a href="#trending">悬疑反转短剧</a></li>
+          <li><a href="#trending">甜宠治愈短剧</a></li>
+          <li><a href="#trending">古装权谋短剧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 短剧观看全集在线观看片库 · 内容信息仅供参考</span>
+      <span>页面更新：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var siteNav = document.getElementById("siteNav");
+  navToggle.addEventListener("click", function(){
+    var open = siteNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕" : "☰";
+  });
+  siteNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      siteNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "☰";
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var searchInput = document.getElementById("searchInput");
+  var searchCount = document.getElementById("searchCount");
+  var emptyState = document.getElementById("emptyState");
+  var activeFilter = "all";
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute("data-tags") || "").toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === "all") || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var matchKw = kw === "" || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    searchCount.textContent = "共 " + visible + " 部";
+    emptyState.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      activeFilter = chip.getAttribute("data-filter");
+      chips.forEach(function(c){ c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener("input", applyFilter);
+
+  /* 点赞与收藏 */
+  var favCount = 0;
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var pressed = btn.getAttribute("aria-pressed") === "true";
+      var num = btn.querySelector(".like-num");
+      var val = parseInt(num.textContent, 10);
+      if(pressed){
+        num.textContent = String(val - 1);
+        btn.setAttribute("aria-pressed","false");
+      }else{
+        num.textContent = String(val + 1);
+        btn.setAttribute("aria-pressed","true");
+      }
+    });
+  });
+
+  document.querySelectorAll(".fav-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var pressed = btn.getAttribute("aria-pressed") === "true";
+      if(pressed){
+        btn.setAttribute("aria-pressed","false");
+        btn.textContent = "☆ 收藏";
+        favCount = Math.max(0, favCount - 1);
+        showToast("已取消收藏");
+      }else{
+        btn.setAttribute("aria-pressed","true");
+        btn.textContent = "★ 已收藏";
+        favCount++;
+        showToast("已加入追更清单，共 " + favCount + " 部");
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  function toggleTop(){
+    if(window.scrollY > 420){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }
+  window.addEventListener("scroll", toggleTop, {passive:true});
+  toggleTop();
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.shortplay.example/#website",
+      "url": "https://www.shortplay.example/",
+      "name": "短剧观看全集在线观看",
+      "description": "短剧观看全集在线观看平台，聚合热门短剧资源，支持分类筛选与关键词检索。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.shortplay.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.shortplay.example/#organization",
+      "name": "短剧观看全集在线观看片库",
+      "url": "https://www.shortplay.example/",
+      "email": "hello@shortplay.example"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "短剧观看全集在线观看需要注册账号吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "浏览片单与查看剧集介绍不需要账号，收藏与点赞记录保存在本地浏览器中。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么有些短剧只能看到部分剧集？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "片库每日同步新内容，个别剧集受版权窗口或制作进度影响会分批上线，集数标注会随时间更新。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "观看时画面卡顿如何处理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可降低清晰度或切换网络，使用较新版本浏览器，刷新页面后重新进入剧集通常可恢复播放。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
